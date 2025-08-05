@@ -21,3 +21,5 @@ def test_sauce_demo_login(page: Page):
     password_field = page.locator("#password") # Using ID for robustness
     password_field.fill("secret_sauce") # Use the provided test password
     print("Entered password: secret_sauce")
+
+    print(type(page.locator("#password")))

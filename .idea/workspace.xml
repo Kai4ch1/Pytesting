@@ -4,20 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="90c77b9a-3ae1-4f36-b2b5-386d6696ce5b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Python-Pytest.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/API_Testing/Tests/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/API_Testing/Tests/basic_tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/API_Testing/Tests/playwright_basic_tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/API_Testing/api/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/API_Testing/api/client.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/API_Testing/config/.env" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/API_Testing/requirements.txt" afterDir="false" />
+    <list default="true" id="90c77b9a-3ae1-4f36-b2b5-386d6696ce5b" name="Changes" comment="second commit">
+      <change afterPath="$PROJECT_DIR$/API_Testing/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API_Testing/pages/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API_Testing/pages/cart_page/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API_Testing/pages/cart_page/cart.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API_Testing/pages/checkout_page/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API_Testing/pages/checkout_page/checkout_page.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API_Testing/pages/inventory_page/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/API_Testing/pages/inventory_page/inventory_page.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/Python-Pytest.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Python-Pytest.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/API_Testing/Tests/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/API_Testing/__init__.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/API_Testing/Tests/basic_tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/API_Testing/tests/basic_tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/API_Testing/Tests/playwright_basic_tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/API_Testing/tests/playwright_basic_tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/API_Testing/config/.env" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,8 +33,25 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="pw-tests" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Kai4ch1&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Kai4ch1/Pytesting.git&quot;,
+    &quot;accountId&quot;: &quot;a55f77cb-eccf-4464-9769-267a273574ed&quot;
+  }
+}</component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
@@ -48,14 +66,63 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.exec.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "playwright-sandbox",
+    "last_opened_file_path": "C:/Users/carl4/Python-Pytest/API_Testing/tests_pw",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "settings.editor.splitter.proportion": "0.28409094"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\carl4\Python-Pytest\API_Testing\tests_pw" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\carl4\Python-Pytest\API_Testing\pages" />
+      <recent name="C:\Users\carl4\Python-Pytest\API_Testing\pages\inventory_page" />
+      <recent name="C:\Users\carl4\Python-Pytest\API_Testing" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="exec" type="PythonConfigurationType" factoryName="Python">
+      <module name="Python-Pytest" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.13" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="net.ashald.envfile">
+        <option name="IS_ENABLED" value="false" />
+        <option name="IS_SUBST" value="false" />
+        <option name="IS_PATH_MACRO_SUPPORTED" value="false" />
+        <option name="IS_IGNORE_MISSING_FILES" value="false" />
+        <option name="IS_ENABLE_EXPERIMENTAL_INTEGRATIONS" value="false" />
+        <ENTRIES>
+          <ENTRY IS_ENABLED="true" PARSER="runconfig" IS_EXECUTABLE="false" />
+        </ENTRIES>
+      </EXTENSION>
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -71,6 +138,30 @@
       <option name="presentableId" value="Default" />
       <updated>1750967380397</updated>
     </task>
+    <task id="LOCAL-00001" summary="second commit">
+      <option name="closed" value="true" />
+      <created>1753712177796</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1753712177796</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="second commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="second commit" />
   </component>
 </project>

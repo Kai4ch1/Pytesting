@@ -3,7 +3,7 @@
 
 import pytest
 # Correct import path: 'api' is a direct sub-package from the API_Testing root
-from api.client import APIClient
+from API_Testing.api.client import APIClient
 
 
 @pytest.fixture
